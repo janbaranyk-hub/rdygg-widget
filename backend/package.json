@@ -1,0 +1,19 @@
+{
+  "name": "rdy-widget-backend",
+  "version": "1.0.0",
+  "description": "Backend API for rdy.gg player stats widget",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "cheerio": "^1.0.0-rc.12",
+    "node-fetch": "^3.3.2",
+    "puppeteer": "^21.6.1",
+    "sharp": "^0.33.2"
+  }
+}
